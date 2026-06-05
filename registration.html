@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>Registration form</h2>
+        <form>
+
+            <label>Full Name:</label>
+            <input type="text",name="Fullname" placeholder="Enter your name"required><br>
+
+            <label >Email :</label>
+            <input type="email"name= "email"placeholder = "Enter your email"required>
+            <br>
+            <label >Password:</label>
+            <input type="password" name="password"placeholder="Enter password"minlength= "6"required>
+            <br>
+            <label >Confirm Password:</label>
+            <input type="password"name="confirm_password"placeholder="Confirm password"required>
+            <br>
+
+            <label >Phone Number</label>
+            <input type="tel"name="phone"pattern="[0-9]{10}"placeholder="10-digit number" required>
+            <br>
+
+            <label>Date of Birth</label>
+            <input type="date"name="dob"required>
+            <br>
+
+            <label>Gender:</label><br>
+<input type="radio" name="gender" value="male"> Male
+<input type="radio" name="gender" value="female"> Female
+<input type="radio" name="gender" value="other"> Other
+<br><br>
+<label>Country:</label>
+<select name="country" required>
+<option value="">Select</option>
+<option>India</option>
+<option>USA</option>
+<option>UK</option>
+</select>
+<input type="checkbox" required> I agree to the terms and conditions
+<input type="submit" value="Register" class="btn">
+        </form>
+
+    </div>
+</body>
+</html>
